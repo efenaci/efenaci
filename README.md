@@ -13,7 +13,7 @@ I'm a 3rd-year **Management Information Systems (MIS)** student focusing on soft
 
 ### 🛠️ Languages & Tools
 
-[![My Skills](https://skillicons.dev/icons?i=cs,c,py,visualstudio)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cs,c,py,visualstudio,SQL Server)](https://skillicons.dev)
 
 ![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
 
