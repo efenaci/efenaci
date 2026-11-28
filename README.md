@@ -1,6 +1,6 @@
 ### Hi there, I'm Efe Naci Yurttapan 👋
 
-I'm a 3rd-year **Management Information Systems (MIS)** student focusing on software development, desktop applications, and database management. Currently building projects with **C# Windows Forms** and **SQL Server**, and looking for internship opportunities to apply my analytical and technical skills.
+I am a fourth-year student in the Management Information Systems (MIS) department, with a focus on desktop applications and database management. I am currently developing projects using C# Windows Forms and SQL Server.
 
 ---
 
