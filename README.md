@@ -13,9 +13,12 @@ I'm a 3rd-year **Management Information Systems (MIS)** student focusing on soft
 
 ### 🛠️ Languages & Tools
 
-[![My Skills](https://skillicons.dev/icons?i=c,cs,cpp,py)](https://skillicons.dev)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cs,cpp,py" alt="Languages" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" width="48" height="48" alt="MSSQL" />
+</p>
 
-![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/efenaci/efenaci/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/efenaci/efenaci/output/github-contribution-grid-snake.svg">
